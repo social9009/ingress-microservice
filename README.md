@@ -26,5 +26,4 @@ This project demonstrates a production-grade deployment of a multi-page web appl
 | Monitoring      | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=flat&logo=grafana&logoColor=white) |
 | GitOps          | ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white) |
 
-## 🌐 Project Video
-https://youtu.be/3fhvnsNY5fc
+
